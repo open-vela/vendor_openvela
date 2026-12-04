@@ -5,6 +5,9 @@
 # You can then do "make savedefconfig" to generate a new defconfig file that includes your
 # modifications.
 #
+# CONFIG_AI_AGENT_WEIXIN is not set
+CONFIG_AI_HELLO=y
+CONFIG_EXAMPLES_AI_AGENT_VELA=y
 # CONFIG_LV_BUILD_EXAMPLES is not set
 CONFIG_ADBD_FILE_SERVICE=y
 CONFIG_ADBD_QEMU_SERVER=y
